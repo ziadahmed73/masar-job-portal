@@ -1,0 +1,129 @@
+<html>
+    <head>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/register.css" rel="stylesheet">
+    </head>
+    <body>
+<div class="signup-wrap">
+ 
+  <!-- LEFT PANEL -->
+  <div class="signup-left">
+    <div class="brand">MASAR</div>
+    <h1>Find the Best Jobs in Egypt</h1>
+    <p class="subtitle">Create your account and start applying for jobs</p>
+ 
+    <ul class="benefit-list">
+      <li><span class="check-badge">✓</span> Apply for jobs easily</li>
+      <li><span class="check-badge">✓</span> Receive alerts for the best jobs</li>
+      <li><span class="check-badge">✓</span> Get discovered by top companies</li>
+      <li><span class="check-badge">✓</span> Explore the right jobs &amp; career opportunities</li>
+    </ul>
+ 
+    <div class="trusted-label">TRUSTED BY OVER 45,000 COMPANIES</div>
+    <div class="trusted-logos">
+      <span>Vodafone</span>
+      <span>ITWORX</span>
+      <span>Allianz</span>
+      <span>DHL</span>
+    </div>
+  </div>
+ 
+  <!-- RIGHT: FORM -->
+  <div class="signup-right">
+    <div class="signup-card">
+ 
+      <button type="button" class="btn-google">
+        <span class="g-icon">
+          <svg width="13" height="13" viewBox="0 0 18 18">
+            <path fill="#4285F4" d="M17.64 9.2c0-.64-.06-1.25-.16-1.84H9v3.48h4.84a4.14 4.14 0 0 1-1.8 2.72v2.26h2.9c1.7-1.57 2.7-3.88 2.7-6.62z"/>
+            <path fill="#34A853" d="M9 18c2.43 0 4.47-.8 5.96-2.18l-2.9-2.26c-.81.54-1.84.86-3.06.86-2.35 0-4.34-1.59-5.05-3.72H.98v2.33A9 9 0 0 0 9 18z"/>
+            <path fill="#FBBC05" d="M3.95 10.7A5.4 5.4 0 0 1 3.67 9c0-.59.1-1.16.28-1.7V4.97H.98A9 9 0 0 0 0 9c0 1.45.35 2.83.98 4.03l2.97-2.33z"/>
+            <path fill="#EA4335" d="M9 3.58c1.32 0 2.5.45 3.44 1.35l2.58-2.58C13.46.89 11.43 0 9 0A9 9 0 0 0 .98 4.97l2.97 2.33C4.66 5.17 6.65 3.58 9 3.58z"/>
+          </svg>
+        </span>
+        Sign up with Google
+      </button>
+ 
+      <div class="divider">or</div>
+ 
+      <form id="signupForm" novalidate>
+        <div class="row mb-3">
+          <div class="col-6">
+            <label for="firstName" class="form-label">Firstname</label>
+            <input type="text" class="form-control" id="firstName" required>
+            <div class="invalid-feedback">Please enter your first name.</div>
+          </div>
+          <div class="col-6">
+            <label for="lastName" class="form-label">Last name</label>
+            <input type="text" class="form-control" id="lastName" required>
+            <div class="invalid-feedback">Please enter your last name.</div>
+          </div>
+        </div>
+ 
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email" required>
+          <div class="invalid-feedback">Please enter your email address</div>
+        </div>
+ 
+        <div class="mb-3">
+          <label for="password" class="form-label">Password</label>
+          <input type="password" class="form-control" id="password" minlength="6" required>
+          <div class="invalid-feedback">Please enter at least 6 characters</div>
+        </div>
+ 
+        <div class="mb-3">
+          <label for="jobTitles" class="form-label">What job titles are you looking for?</label>
+          <input type="text" class="form-control" id="jobTitles" placeholder="e.g. Marketing, Data Analyst, Sales, etc">
+        </div>
+ 
+        <button type="submit" class="btn-signup">Sign Up</button>
+ 
+      </form>
+ 
+      <div class="login-hint">Already on MASAR? <a href="login.html">Log in</a></div>
+ 
+    </div>
+  </div>
+ 
+</div>
+
+
+<script>
+  const form = document.getElementById('signupForm');
+  const fields = ['firstName','lastName','email','password'].map(id => document.getElementById(id));
+ 
+  function validateField(input){
+    let ok = true;
+    if (input.type === 'email') {
+      ok = input.value.trim() !== '' && input.checkValidity();
+    } else if (input.id === 'password') {
+      ok = input.value.trim().length >= 6;
+    } else {
+      ok = input.value.trim() !== '';
+    }
+    input.classList.toggle('is-invalid', !ok);
+    return ok;
+  }
+ 
+  fields.forEach(input => {
+    input.addEventListener('input', () => validateField(input));
+  });
+ 
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    let allValid = true;
+    fields.forEach(input => {
+      if (!validateField(input)) allValid = false;
+    });
+ 
+    if (allValid) {
+      // Placeholder: hook up real account-creation call here
+      alert('Account created successfully (demo).');
+    }
+  });
+</script>
+
+
+    </body>
+</html>

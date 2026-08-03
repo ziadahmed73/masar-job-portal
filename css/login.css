@@ -1,0 +1,348 @@
+:root{
+    --navy: #0b1638;
+    --text: #ffffff;
+    --text-muted: #c7cbe0;
+    --link: #ffffff;
+  }
+ 
+  *{ box-sizing:border-box; }
+ 
+  body{
+    margin:0;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background:#f2f3f6;
+  }
+ 
+  .site-footer{
+    background: var(--navy);
+    color: var(--text);
+    padding: 50px 60px 40px;
+  }
+ 
+  .footer-inner{
+    max-width: 1300px;
+    margin: 0 auto;
+    display:flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content:space-between;
+  }
+ 
+  .footer-col h3{
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin: 0 0 20px 0;
+    letter-spacing: 0.5px;
+  }
+ 
+  .footer-col h4{
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin: 0 0 20px 0;
+  }
+ 
+  .footer-col p{
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin: 0 0 20px 0;
+    max-width: 340px;
+  }
+ 
+  .footer-col a{
+    color: var(--text);
+  }
+ 
+  .footer-col a.underline{
+    text-decoration: underline;
+  }
+ 
+  .members-label{
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin: 0 0 12px 0;
+  }
+ 
+  .letters{
+    display:flex;
+    flex-wrap:wrap;
+    gap: 10px;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    max-width: 320px;
+  }
+ 
+  .letters a{
+    color: var(--text-muted);
+    text-decoration:none;
+  }
+ 
+  .letters a:hover{
+    color:#fff;
+  }
+ 
+  .col-brand{
+    flex: 1.4;
+    min-width: 260px;
+  }
+ 
+  .links-group{
+    display:flex;
+    gap: 60px;
+    flex: 1.6;
+    min-width: 380px;
+  }
+ 
+  .links-list{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    flex-direction:column;
+    gap: 14px;
+  }
+ 
+  .links-list a{
+    text-decoration:none;
+    font-size: 0.92rem;
+    color: var(--text);
+  }
+ 
+  .links-list a:hover{
+    text-decoration: underline;
+  }
+ 
+  .col-follow{
+    flex: 1;
+    min-width: 220px;
+  }
+ 
+  .social-row{
+    display:flex;
+    gap: 14px;
+    margin-bottom: 26px;
+  }
+ 
+  .social-row a{
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1.5px solid rgba(255,255,255,0.4);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    text-decoration:none;
+  }
+ 
+  .social-row svg{
+    width: 16px;
+    height: 16px;
+    fill: #fff;
+  }
+ 
+  .copyright{
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+ 
+  .copyright a{
+    color: var(--text-muted);
+    text-decoration: underline;
+  }
+ 
+  @media (max-width: 860px){
+    .footer-inner{ flex-direction:column; gap: 36px; }
+    .links-group{ gap: 40px; }
+  }
+
+
+
+  :root{
+    --blue: #062ba0;
+    --blue-dark: #041f78;
+  }
+ 
+  body{
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+    overflow-x:hidden;
+    background:
+      radial-gradient(circle at 15% 25%, rgba(255,225,180,0.35), transparent 35%),
+      radial-gradient(circle at 80% 70%, rgba(255,190,120,0.15), transparent 40%),
+      linear-gradient(120deg, #2b2318 0%, #1c1712 45%, #100c08 100%);
+  }
+ 
+  body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background: rgba(8,8,12,0.45);
+    z-index:0;
+  }
+ 
+  .login-card{
+    position:relative;
+    z-index:1;
+    width: 100%;
+    max-width: 440px;
+    background:#fff;
+    border-radius: 14px;
+    padding: 40px 36px;
+    box-shadow: 0 30px 70px rgba(0,0,0,0.35);
+    margin: 40px 16px;
+  }
+ 
+  .brand{
+    text-align:center;
+    font-weight:800;
+    font-size: 1.7rem;
+    color: var(--blue);
+    letter-spacing: 0.5px;
+    margin-bottom: 22px;
+  }
+ 
+  .login-card h1{
+    text-align:center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color:#14142b;
+    margin-bottom: 22px;
+  }
+ 
+  .btn-google{
+    width:100%;
+    background:#fff;
+    border: 1.5px solid #dcdfe6;
+    color:#14142b;
+    font-weight:600;
+    font-size: 0.95rem;
+    padding: 11px;
+    border-radius: 8px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap: 10px;
+    margin-bottom: 20px;
+    transition: background 0.15s ease;
+  }
+ 
+  .btn-google:hover{
+    background:#f5f6f8;
+  }
+ 
+  .divider{
+    display:flex;
+    align-items:center;
+    gap: 12px;
+    color:#9a9ea8;
+    font-size: 0.85rem;
+    margin-bottom: 20px;
+  }
+ 
+  .divider::before, .divider::after{
+    content:"";
+    flex:1;
+    height:1px;
+    background:#e3e5ea;
+  }
+ 
+  .form-label{
+    font-weight:600;
+    font-size: 0.88rem;
+    color:#14142b;
+  }
+ 
+  .form-control{
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1.5px solid #dcdfe6;
+    font-size: 0.95rem;
+  }
+ 
+  .form-control:focus{
+    border-color: var(--blue);
+    box-shadow: 0 0 0 0.2rem rgba(6,43,160,0.15);
+  }
+ 
+  .password-wrap{
+    position:relative;
+  }
+ 
+  .password-wrap .toggle-eye{
+    position:absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor:pointer;
+    color:#8a8f9c;
+    background:none;
+    border:none;
+    padding:0;
+    font-size: 1.1rem;
+  }
+ 
+  .forgot-link{
+    display:block;
+    text-align:right;
+    font-size: 0.85rem;
+    color: var(--blue);
+    text-decoration:none;
+    margin-top: 8px;
+    margin-bottom: 22px;
+  }
+ 
+  .forgot-link:hover{
+    text-decoration:underline;
+  }
+ 
+  .btn-signin{
+    width:100%;
+    background: var(--blue);
+    border:none;
+    color:#fff;
+    font-weight:700;
+    font-size: 1rem;
+    padding: 12px;
+    border-radius: 8px;
+    transition: background 0.15s ease;
+  }
+ 
+  .btn-signin:hover{
+    background: var(--blue-dark);
+    color:#fff;
+  }
+ 
+  .join-now{
+    text-align:center;
+    font-size: 0.9rem;
+    color:#5b6072;
+    margin-top: 24px;
+  }
+ 
+  .join-now a{
+    color: var(--blue);
+    font-weight:700;
+    text-decoration:none;
+  }
+ 
+  .join-now a:hover{
+    text-decoration:underline;
+  }
+ 
+  .invalid-feedback{
+    font-size: 0.82rem;
+    display:none;
+  }
+ 
+  .is-invalid ~ .invalid-feedback{
+    display:block;
+  }
+
+
+  
